@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silver Cow by Rickkh | Himalayan Salt Toothpaste</title>
+<meta name="description" content="Silver Cow is a pink Himalayan salt toothpaste from Rickkh. It keeps teeth bright, your mouth clean, and helps prevent gum inflammation.">
+<meta name="theme-color" content="#FF7694">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23FF7694' d='M16 2l12 9-4 17H8L4 11z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gloock&family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <!-- Class to allow css and javascipt select the element -->
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav" data-theme="pink">
+    <a class="brand" href="#home" aria-label="Rickkh, Silver Cow. Back to top">
+        <img class="brand-logo" src="./img/logo-sm.png" width="240" height="251" alt="">
+    </a>
+
+    <nav class="menu" id="menu" aria-label="Main">
+        <ul>
+            <li><a href="#home" data-link="home">Home</a></li>
+            <li><a href="#about" data-link="about">About</a></li>
+            <li><a href="#product" data-link="product">Product</a></li>
+            <li><a href="#feedback" data-link="feedback">Feedback</a></li>
+            <li><a href="#contact" data-link="contact">Contact</a></li>
+            <li class="menu-cta"><a class="btn" href="#order">Order for $7</a></li>
+        </ul>
+    </nav>
+
+    <a class="btn btn-small nav-cta" href="#order">Order for $7</a>
+
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="burger-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+</header>
+
+<!-- The one product that travels down the page (desktop). Position is set in index.js -->
+<img class="tube" id="tube" src="./img/product.png" width="305" height="993"
+     alt="Silver Cow Himalayan Salt Toothpaste tube">
+
+<main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="home" data-theme="pink" data-tube="0,3,1.1,0,1">
+        <div class="crystals" id="crystals" aria-hidden="true"></div>
+
+        <h1 class="hero-title" aria-label="Silver Cow">
+            <span class="line line-a" aria-hidden="true"><span class="w" style="--i:0">Silver</span></span>
+            <span class="line line-b" aria-hidden="true"><span class="w" style="--i:1">Cow</span></span>
+        </h1>
+
+        <div class="hero-foot">
+            <div class="hero-copy">
+                <p class="lede">Pink Himalayan salt toothpaste. It keeps teeth bright, your mouth clean, and helps prevent gum inflammation.</p>
+                <p>ថ្នាំដុសធ្មេញអំបិលហិម៉ាឡៃយ៉ានពណ៌ផ្កាឈូកជួយរក្សា  ធ្មេញឱ្យសភ្លឺស្អាត<br> រក្សាអនាម័យក្នុងមាត់ និងជួយការពារការរលាកអញ្ចាញធ្មេញ</p>
+                <div class="actions">
+                    <a class="btn" href="#order">Order for $7</a>
+                    <a class="text-link" href="#details">Watch the tube in motion</a>
+                </div>
+            </div>
+            <div class="hero-side">
+                <p class="kh" lang="km"></p>
+                <p class="small">100 g tube<br>From Rickkh</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+    <!-- ABOUT, 01: introduction -->
+    <section class="ab ab-intro" id="about" data-theme="light" data-nav="about" data-tube="0,10,.7,0,0">
+        <div class="ab-wrap">
+            <header class="ab-label" data-draw><span>01</span><span>About Silver Cow</span></header>
+
+            <div class="intro-grid">
+                <div class="intro-copy" data-in>
+                    <h2 class="ab-h">Pink Himalayan salt, in a tube with a Khmer guardian on the front</h2>
+                    <p class="ab-p">Silver Cow is a pink Himalayan salt toothpaste from Rickkh. It keeps teeth bright, your mouth clean, and helps prevent gum inflammation.</p>
+                    <p>Silver Cow គឺជាថ្នាំដុសធ្មេញដែលផលិតពីអំបិលហិមាល័យពណ៌ផ្កាឈូក។ 
+                        វាជួយឱ្យធ្មេញមានភាពសស្អាត មាត់ស្រស់ស្អាត និងជួយការពារការរលាកអញ្ចាញធ្មេញ។</p>
+                    <dl class="facts" data-draw>
+                        <div><dt>Size</dt><dd>100 g</dd></div>
+                        <div><dt>Base</dt><dd>Pink Himalayan salt</dd></div>
+                        <div><dt>Price</dt><dd>$7 a tube</dd></div>
+                    </dl>
+                </div>
+
+                <div class="collage" aria-label="The Silver Cow tube, front and back">
+                    <div class="collage-panel" data-parallax="-0.03">
+                        <img class="collage-tube" src="./img/product.png" width="305" height="993" alt="Silver Cow Himalayan Salt Toothpaste tube">
+                    </div>
+                    <figure class="collage-photo" data-reveal>
+                        <img src="./img/tubes.jpg" width="573" height="957" loading="lazy"
+                             alt="The front and the back of the Silver Cow tube, side by side">
+                    </figure>
+                    <p class="collage-cap" lang="km">គោប្រាក់ <span lang="en">Silver Cow</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT, 02: philosophy -->
+    <section class="ab ab-phil" id="philosophy" data-theme="light" data-nav="about" data-tube="0,10,.7,0,0">
+        <div class="ab-wrap">
+            <header class="ab-label" data-draw><span>02</span><span>The product</span></header>
+
+            <div class="phil-head" data-in>
+                <h2 class="ab-h">One toothpaste, made with care</h2>
+                <p class="ab-p">Silver Cow is a single product, so the whole brand fits in one tube: a pink salt base, natural traditional medicines and a clear promise.</p>
+            </div>
+
+            <ul class="phil-list">
+                <li data-in>
+                    <figure class="phil-img"><img data-reveal src="./img/poster.jpg" width="720" height="960" loading="lazy" style="object-position:50% 0" alt="The Silver Cow tube floating on pink"></figure>
+                    <h3>Bright teeth</h3>
+                    <p>Made to keep teeth bright, as printed on the front of the tube.</p>
+                </li>
+                <li data-in>
+                    <figure class="phil-img"><img data-reveal src="./img/tubes1.png" width="573" height="957" loading="lazy" style="object-position:50% 22%" alt="The front and back of the Silver Cow tube"></figure>
+                    <h3>A clean mouth</h3>
+                    <p>Brush thoroughly at least twice a day. Adults use a bean-sized amount.</p>
+                </li>
+                <li data-in>
+                    <figure class="phil-img"><img data-reveal src="./img/aboutpic3.png" width="645" height="695" loading="lazy" style="object-position:50% 40%" alt="The gold Khmer guardian from the front of the tube"></figure>
+                    <h3>Healthy gums</h3>
+                    <p>Helps prevent gum inflammation, and is made from natural traditional medicines.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ABOUT, 03: ingredients and identity -->
+    <section class="ab ab-ing" id="ingredients" data-theme="dark" data-nav="about" data-tube="0,10,.7,0,0">
+        <div class="ab-wrap">
+            <header class="ab-label" data-draw><span>03</span><span>Ingredients and identity</span></header>
+
+            <div class="ing-grid">
+                <div class="ing-id" data-in>
+                    <div class="ing-ring"><img class="ing-emblem" src="./img/logo.png" width="861" height="900" loading="lazy"
+                         alt="The Rickkh emblem: a gold Khmer guardian face with pink carved ornament, holding a ring of pink salt"></div>
+                    <p class="ing-kh" lang="km">គោប្រាក់ <span lang="en">is Silver Cow in Khmer.</span></p>
+                </div>
+
+                <div class="ing-body" data-in>
+                    <h2 class="ab-h">What is written on the tube</h2>
+                    <dl class="ing-list">
+                        <div data-draw><dt>Pink Himalayan salt</dt><dd>The base of the paste, as printed on the back.</dd></div>
+                        <div data-draw><dt>Sodium monofluorophosphate</dt><dd>A fluoride compound used to help protect teeth against cavities.</dd></div>
+                        <div data-draw><dt>Sodium chloride</dt><dd>the pink salt component.</dd></div>
+                        <div data-draw><dt>Aloe barbadensis</dt><dd>Aloe vera, listed among the ingredients on the back.</dd></div>
+                        <div data-draw><dt>Mentha spicata</dt><dd>provides a mint flavour and fresh feeling.</dd></div>
+                    </dl>
+                    <p class="ab-note">The full ingredient list is printed on the back of the tube.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT, 04: brand story -->
+    <section class="ab ab-story" id="story" data-theme="light" data-nav="about" data-tube="0,10,.7,0,0">
+        <div class="ab-wrap">
+            <header class="ab-label" data-draw><span>04</span><span>Behind the tube</span></header>
+
+            <div class="story-grid">
+                <figure class="ceo">
+                    <div class="ceo-block" aria-hidden="true"></div>
+                    <div class="ceo-photo" data-reveal>
+                        <img src="./img/ceo.jpg" width="900" height="1061" loading="lazy"
+                             alt="The CEO of Rickkh smiling and holding up a Silver Cow tube, against a dark background">
+                    </div>
+                    <figcaption>Brand Owner, Rickkh</figcaption>
+                </figure>
+
+                <div class="story-copy" data-in>
+                    <!-- Draft copy: replace with Rickkh's own story. Everything here is already printed on the product. -->
+                    <h2 class="ab-h">Our name is on every tube</h2>
+                    <p class="ab-p">Rick Kh is a Cambodian YouTube creator known for sharing dental care tips and product reviews, including a video on Himalayan salt toothpaste.</p>
+                    <p class="ab-p">One tube costs $7. To order, or to tell us what you think, message us on Facebook or call.</p>
+                    <a class="text-link" href="#feedback">Share your feedback</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT -->
+    <section class="showcase" id="product" data-theme="rose">
+        <div class="stage-wrap" id="stageWrap" data-tube="0,0,1.12,-4,1" data-hold data-spin="14">
+            <div class="stage" id="stage">
+                <h2 class="sr-only">What Silver Cow does</h2>
+
+                <img class="m-only stage-tube" src="./img/product.png" width="305" height="993" alt="" loading="lazy">
+
+                <article class="chapter ch-left on">
+                    <h3>Brighter teeth</h3>
+                    <p>Salt crystals in a pink paste that keeps teeth bright, morning and night.</p>
+                    <p>ជួយថែរក្សាធ្មេញឱ្យមានភាពសស្អាត និងភ្លឺរលោង</p>
+                </article>
+                <article class="chapter ch-right">
+                    <h3>A cleaner mouth</h3>
+                    <p>Helps keep your mouth clean, brush after brush.</p>
+                    <p>ជួយឱ្យមាត់ធ្មេញស្អាត និងមានអនាម័យរាល់ពេលដុសធ្មេញ</p>
+                </article>
+                <article class="chapter ch-left">
+                    <h3>Calmer gums</h3>
+                    <p>Helps prevent gum inflammation, with natural traditional medicines.</p>
+                    <p>ជួយការពារការរលាកអញ្ចាញធ្មេញ ដោយផ្សំពីឱសថបុរាណធម្មជាតិ</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="details" id="details" data-theme="light" data-tube="0,10,.7,0,0">
+            <div class="details-wrap">
+                <div class="details-head" data-in>
+                    <h2 class="ab-h">Look closer</h2>
+                    <p class="ab-p">The front, the back, and a short silent clip.</p>
+                </div>
+
+                <div class="details-grid">
+                    <figure class="media d-photo" data-reveal>
+                        <img src="./img/tubes1.png" width="573" height="957" loading="lazy"
+                             alt="The front and back of the Silver Cow tube, standing side by side on pink">
+                    </figure>
+
+                    <figure class="media d-video">
+                        <video id="clip" muted loop playsinline preload="metadata" poster="./img/poster.jpg"
+                               aria-label="Silent 8-second clip of the Silver Cow tube floating, with its label and price">
+                            <source src="./img/demo.mp4" type="video/mp4">
+                        </video>
+                    </figure>
+
+                    <dl class="specs">
+                        <div><dt>Size</dt><dd>100 g</dd></div>
+                        <div><dt>Base</dt><dd>Pink Himalayan salt</dd></div>
+                        <div><dt>Made from</dt><dd>Natural traditional medicines</dd></div>
+                        <div><dt>Sugar free</dt><dd>Yes, marked on the back of the tube</dd></div>
+                        <div><dt>How to use</dt><dd>Adults use a bean-sized amount and brush at least twice a day.</dd></div>
+                        <div><dt>Ingredients</dt><dd>Listed on the back of the tube.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="order" id="order" data-theme="pink" data-tube="0,10,.88,0,1">
+        <div class="order-grid">
+            <p class="price"><span class="num">$7</span><span class="kh" lang="km">មួយដប</span></p>
+
+            <img class="m-only order-tube" src="./img/product.png" width="305" height="993" alt="" loading="lazy">
+
+            <div class="order-copy">
+                <h2 class="display">Take Silver Cow home</h2>
+                <p>One tube is $7. Message us on Facebook or call to order.</p>
+                <div class="actions">
+                    <a class="btn" href="https://web.facebook.com/profile.php?id=61572336643976" rel="noopener" target="_blank">Order on Facebook</a>
+                    <a class="text-link" href="tel:+855962525343">Call 096 25 25 343</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FEEDBACK: real reviews from the Rickkh Facebook page (excerpts, shown as written) -->
+    <section class="feedback" id="feedback" data-theme="light" data-tube="0,10,.88,0,0">
+        <div class="ab-wrap">
+            <header class="ab-label" data-draw><span>05</span><span>Feedback</span></header>
+
+            <div class="fb-grid">
+                <div data-in>
+                    <h2 class="ab-h">What customers say</h2>
+                    <p class="ab-p">Reviews from the Silver Cow page on Facebook. Tried it yourself? We would like to hear from you too.</p>
+                    <div class="fb-actions">
+                        <a class="btn" href="https://web.facebook.com/profile.php?id=61572336643976&amp;sk=reviews" rel="noopener" target="_blank">Read all reviews</a>
+                        <a class="text-link" href="tel:+855962525343">Call 096 25 25 343</a>
+                    </div>
+                </div>
+                <p class="rating" data-in>
+                    <span class="rating-num">100%</span>
+                    <span class="rating-cap">recommend, based on 72 reviews on Facebook</span>
+                </p>
+            </div>
+
+            <ul class="reviews">
+                <li data-draw data-in>
+                    <blockquote lang="km">
+                        <p>ផលិតផលល្អគុណភាពខ្ពស់ ប្រើដោយទំនុកចិត្ត…</p>
+                    </blockquote>
+                    <p class="rev-by"><strong>Chea Sokthai</strong> recommends</p>
+                </li>
+                <li data-draw data-in>
+                    <blockquote lang="km">
+                        <p>ការគាំទ្រផលិតផលខ្មែរ 🇰🇭 (ប្រេនកូនខ្មែរ) 🇰🇭 ដែលមានគុណភាពល្អពិតៗ… តម្លៃសមរម្យ</p>
+                    </blockquote>
+                    <p class="rev-by"><strong>Xing Xing</strong> recommends</p>
+                </li>
+                <li data-draw data-in>
+                    <blockquote lang="km">
+                        <p>ថ្នាំដុះធ្មេញប្រេនកូនខ្មែរ 🇰🇭 ល្អប្រើណាស់ គុណភាពលើសពីតម្លៃ</p>
+                    </blockquote>
+                    <p class="rev-by"><strong>Phkay Phkay</strong> recommends</p>
+                </li>
+            </ul>
+            <p class="ab-note rev-note">Excerpts from public reviews on the Silver Cow Facebook page, in the reviewers' own words.</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer" id="contact" data-theme="dark">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <img class="f-logo" src="./img/logo-sm.png" width="240" height="251" alt="Rickkh">
+            <p>Rickkh, Silver Cow. Pink Himalayan salt toothpaste.</p>
+        </div>
+
+        <div>
+            <h2 class="f-head">Contact</h2>
+            <ul>
+                <li>Phone: <a href="tel:+855962525343">096 25 25 343</a></li>
+                <li>Location: Cambodia</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="f-head">Follow</h2>
+            <ul>
+                <li><a href="https://web.facebook.com/profile.php?id=61572336643976" rel="noopener" target="_blank">Facebook</a></li>
+                <li><a href="https://www.tiktok.com/@.silver.cow" rel="noopener" target="_blank">TikTok</a></li>
+                <li><a href="https://www.instagram.com/silver.cow.official/" rel="noopener" target="_blank">Instagram</a></li>
+            </ul>
+        </div>
+    </div>
+    <p class="legal">© 2026 Rickkh. Silver Cow is a Rickkh product.</p>
+</footer>
+
+<script src="./index.js"></script>
+</body>
+</html>
